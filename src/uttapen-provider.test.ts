@@ -57,7 +57,7 @@ describe('createUttapen', () => {
     expect(text).toBe('Hello!');
     expect(usage.inputTokens).toBe(3);
     const [url, init] = fetch.mock.calls[0];
-    expect(String(url)).toBe('https://api.uttapen.ir/v1/chat/completions');
+    expect(String(url)).toBe('https://api.uttapen.com/v1/chat/completions');
     const headers = new Headers(init?.headers);
     expect(headers.get('authorization')).toBe('Bearer sk-up-test');
     expect(JSON.parse(String(init?.body)).model).toBe('uttapen/tuta');
@@ -145,7 +145,7 @@ describe('createUttapen', () => {
     });
     expect(embedding).toEqual([0.1, 0.2]);
     expect(String(fetch.mock.calls[0][0])).toBe(
-      'https://api.uttapen.ir/v1/embeddings',
+      'https://api.uttapen.com/v1/embeddings',
     );
   });
 });

@@ -1,6 +1,6 @@
 {
   "name": "uttapen-ai-sdk-provider",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Uttapen provider for the Vercel AI SDK: an OpenAI-compatible gateway to 400+ models with one API key",
   "license": "MIT",
   "type": "module",
@@ -48,15 +48,15 @@
   "engines": {
     "node": ">=20"
   },
-  "homepage": "https://uttapen.ir/en",
+  "homepage": "https://uttapen.com/en",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/uttapen-ir/uttapen-ai-sdk-provider.git"
+    "url": "git+https://github.com/uttapen/uttapen-ai-sdk-provider.git"
   },
   "bugs": {
-    "url": "https://github.com/uttapen-ir/uttapen-ai-sdk-provider/issues"
+    "url": "https://github.com/uttapen/uttapen-ai-sdk-provider/issues"
   },
-  "author": "Uttapen <dev@uttapen.ir>",
+  "author": "Uttapen <dev@uttapen.com>",
   "keywords": [
     "ai",
     "ai-sdk",

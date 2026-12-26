@@ -41,7 +41,7 @@ export interface UttapenProviderSettings {
    */
   apiKey?: string;
   /**
-   * Base URL for the API calls. Defaults to `https://api.uttapen.ir/v1`.
+   * Base URL for the API calls. Defaults to `https://api.uttapen.com/v1`.
    */
   baseURL?: string;
   /**
@@ -97,7 +97,7 @@ export interface UttapenProvider extends ProviderV4 {
   imageModel(modelId: UttapenImageModelId): ImageModelV4;
 }
 
-const defaultBaseURL = 'https://api.uttapen.ir/v1';
+const defaultBaseURL = 'https://api.uttapen.com/v1';
 
 const uttapenErrorStructure: ProviderErrorStructure<UttapenErrorData> = {
   errorSchema: {

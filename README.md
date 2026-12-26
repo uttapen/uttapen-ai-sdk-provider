@@ -1,6 +1,6 @@
 # Uttapen Provider for the Vercel AI SDK
 
-The [Uttapen](https://uttapen.ir/en) provider for the [AI SDK](https://ai-sdk.dev/docs).
+The [Uttapen](https://uttapen.com/en) provider for the [AI SDK](https://ai-sdk.dev/docs).
 
 Uttapen is an OpenAI-compatible gateway to 400+ models from OpenAI, Anthropic, Google, DeepSeek and more, with one API key and a prepaid wallet.
 
@@ -17,7 +17,7 @@ npm install uttapen-ai-sdk-provider ai
 
 Requires AI SDK 7 (`ai@^7`).
 
-Create an API key in your [Uttapen dashboard](https://uttapen.ir/en) and set it as an environment variable:
+Create an API key in your [Uttapen dashboard](https://uttapen.com/en) and set it as an environment variable:
 
 ```bash
 UTTAPEN_API_KEY=sk-up-...
@@ -44,7 +44,7 @@ const uttapen = createUttapen({
 | Setting   | Type                     | Description                                                             |
 | --------- | ------------------------ | ----------------------------------------------------------------------- |
 | `apiKey`  | `string`                 | API key sent in the `Authorization` header. Defaults to `UTTAPEN_API_KEY`. |
-| `baseURL` | `string`                 | URL prefix for API calls. Defaults to `https://api.uttapen.ir/v1`.      |
+| `baseURL` | `string`                 | URL prefix for API calls. Defaults to `https://api.uttapen.com/v1`.      |
 | `headers` | `Record<string, string>` | Custom headers to include in the requests.                              |
 | `fetch`   | `FetchFunction`          | Custom `fetch` implementation, e.g. for testing or as middleware.       |
 
@@ -146,14 +146,14 @@ const { image } = await generateImage({
 Any model id from the public catalog works. The catalog needs no API key:
 
 ```bash
-curl https://api.uttapen.ir/v1/models
+curl https://api.uttapen.com/v1/models
 ```
 
 Model ids use the `vendor/model` form, for example `openai/gpt-5.4`, `anthropic/claude-sonnet-5.5` or `google/gemini-3.8-flash`. The `uttapen/tuta`, `uttapen/rivan` and `uttapen/piko` models are routers: you pick a tier and the service selects the underlying model per request.
 
 ## Documentation
 
-- [Uttapen documentation](https://uttapen.ir/en/docs)
+- [Uttapen documentation](https://uttapen.com/en/docs)
 - [AI SDK documentation](https://ai-sdk.dev/docs)
 
 ## License

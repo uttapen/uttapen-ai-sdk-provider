@@ -1,5 +1,5 @@
 // The full, always up-to-date list is available without an API key at
-// https://api.uttapen.ir/v1/models. Any model id from that list is accepted.
+// https://api.uttapen.com/v1/models. Any model id from that list is accepted.
 
 export type UttapenChatModelId =
   | 'uttapen/tuta'
